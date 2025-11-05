@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AplikacijaPotpis", "AplikacijaPotpis\AplikacijaPotpis.csproj", "{B4FAB395-58EF-4DA1-BA1A-30201E1F0178}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4FAB395-58EF-4DA1-BA1A-30201E1F0178}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4FAB395-58EF-4DA1-BA1A-30201E1F0178}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4FAB395-58EF-4DA1-BA1A-30201E1F0178}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4FAB395-58EF-4DA1-BA1A-30201E1F0178}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1E5A5A11-14E0-4952-8348-3ABA44FA7F4A}
+	EndGlobalSection
+EndGlobal

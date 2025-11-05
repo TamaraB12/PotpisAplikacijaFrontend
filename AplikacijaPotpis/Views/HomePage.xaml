@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AplikacijaPotpis.Views.HomePage"
+             BackgroundColor="#003366"
+             Title="Početna">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24"
+                             Spacing="20"
+                             HorizontalOptions="Center">
+
+            <!-- Naslov -->
+            <Label Text="Dobrodošli!"
+                   TextColor="White"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <!-- Razmak -->
+            <BoxView HeightRequest="20" Color="Transparent" />
+
+            <!-- Glavni sadržaj kao mreža (pločice) -->
+            <Grid RowSpacing="20" ColumnSpacing="20">
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Moji dokumenti -->
+                <Frame Grid.Row="0" Grid.Column="0"
+                       BackgroundColor="White"
+                       CornerRadius="12"
+                       Padding="20">
+                    <VerticalStackLayout HorizontalOptions="Center">
+                        <Image Source="dotnet_bot.png"
+                               WidthRequest="48"
+                               HeightRequest="48" />
+                        <Label Text="Moji dokumenti"
+                               TextColor="#003366"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center" />
+                        <Button Text="Otvori"
+                                BackgroundColor="#003366"
+                                TextColor="White"
+                                Clicked="OnDocumentsClicked" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Profil -->
+                <Frame Grid.Row="0" Grid.Column="1"
+                       BackgroundColor="White"
+                       CornerRadius="12"
+                       Padding="20">
+                    <VerticalStackLayout HorizontalOptions="Center">
+                        <Image Source="dotnet_bot.png"
+                               WidthRequest="48"
+                               HeightRequest="48" />
+                        <Label Text="Profil"
+                               TextColor="#003366"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center" />
+                        <Button Text="Otvori"
+                                BackgroundColor="#003366"
+                                TextColor="White"
+                                Clicked="OnProfileClicked" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Podešavanja -->
+                <Frame Grid.Row="1" Grid.Column="0"
+                       BackgroundColor="White"
+                       CornerRadius="12"
+                       Padding="20">
+                    <VerticalStackLayout HorizontalOptions="Center">
+                        <Image Source="dotnet_bot.png"
+                               WidthRequest="48"
+                               HeightRequest="48" />
+                        <Label Text="Podešavanja"
+                               TextColor="#003366"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center" />
+                        <Button Text="Otvori"
+                                BackgroundColor="#003366"
+                                TextColor="White"
+                                Clicked="OnSettingsClicked" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Odjava -->
+                <Frame Grid.Row="1" Grid.Column="1"
+                       BackgroundColor="White"
+                       CornerRadius="12"
+                       Padding="20">
+                    <VerticalStackLayout HorizontalOptions="Center">
+                        <Image Source="dotnet_bot.png"
+                               WidthRequest="48"
+                               HeightRequest="48" />
+                        <Label Text="Odjava"
+                               TextColor="#003366"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center" />
+                        <Button Text="Odjavi se"
+                                BackgroundColor="#003366"
+                                TextColor="White"
+                                Clicked="OnLogoutClicked" />
+                    </VerticalStackLayout>
+                </Frame>
+
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+

@@ -1,0 +1,35 @@
+﻿Visual Studio privremeni fajlovi,
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+Build output,
+bin/
+obj/
+Debug/
+Release/
+
+MAUI / .NET,
+*.db
+*.db-shm
+*.db-wal
+*.dll
+*.exe
+*.pdb
+*.appx
+*.appxupload
+
+Backup i temp fajlovi,
+*.bak
+*.tmp
+*.temp
+
+JetBrains IDE i VS Code,
+.idea/
+.vscode/
+
+Windows sistemski fajlovi,
+Thumbs.db
+desktop.ini
